@@ -1,0 +1,30 @@
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaDatos.deps.json
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaDatos.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaDatos.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaEntidad.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaEntidad.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfoInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfo.cs
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.Up2Date
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\refint\CapaDatos.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\ref\CapaDatos.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaDatos.deps.json
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaDatos.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaDatos.pdb
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaEntidad.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\bin\Debug\net8.0\CapaEntidad.pdb
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.AssemblyReference.cache
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.GeneratedMSBuildEditorConfig.editorconfig
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfoInputs.cache
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfo.cs
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.CoreCompileInputs.cache
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.Up2Date
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\refint\CapaDatos.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\CapaDatos.pdb
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaDatos\obj\Debug\net8.0\ref\CapaDatos.dll

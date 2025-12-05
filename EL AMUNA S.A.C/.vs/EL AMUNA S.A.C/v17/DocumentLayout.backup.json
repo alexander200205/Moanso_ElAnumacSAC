@@ -1,0 +1,568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\forms\\coordinadordetrafico\\cruddeunidades\\crudunidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\coordinadordetrafico\\cruddeunidades\\crudunidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\capadepresentacion\\forms\\coordinadordetrafico\\cruddeunidades\\crudunidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\coordinadordetrafico\\cruddeunidades\\crudunidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\guiatransporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\guiatransporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECAC43E7-8076-4C57-9143-8BE2F3515149}|CapaDatos\\CapaDatos.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadatos\\dat_conductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECAC43E7-8076-4C57-9143-8BE2F3515149}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dat_conductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECAC43E7-8076-4C57-9143-8BE2F3515149}|CapaDatos\\CapaDatos.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadatos\\dat_medida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECAC43E7-8076-4C57-9143-8BE2F3515149}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dat_medida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5526AD57-BDFB-4DB2-B700-DD6A317B2E63}|CapaLogica\\CapaLogica.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capalogica\\log_medida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5526AD57-BDFB-4DB2-B700-DD6A317B2E63}|CapaLogica\\CapaLogica.csproj|solutionrelative:capalogica\\log_medida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\ordentransporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\ordentransporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\forms\\coordinadordetrafico\\crudcliente\\crudclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\coordinadordetrafico\\crudcliente\\crudclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\capadepresentacion\\forms\\coordinadordetrafico\\crudcliente\\crudclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\coordinadordetrafico\\crudcliente\\crudclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5526AD57-BDFB-4DB2-B700-DD6A317B2E63}|CapaLogica\\CapaLogica.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capalogica\\log_cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5526AD57-BDFB-4DB2-B700-DD6A317B2E63}|CapaLogica\\CapaLogica.csproj|solutionrelative:capalogica\\log_cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\conductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\conductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\ubigeo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\ubigeo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5526AD57-BDFB-4DB2-B700-DD6A317B2E63}|CapaLogica\\CapaLogica.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capalogica\\log_conductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5526AD57-BDFB-4DB2-B700-DD6A317B2E63}|CapaLogica\\CapaLogica.csproj|solutionrelative:capalogica\\log_conductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECAC43E7-8076-4C57-9143-8BE2F3515149}|CapaDatos\\CapaDatos.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECAC43E7-8076-4C57-9143-8BE2F3515149}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\forms\\coordinadordetrafico\\panelcoordinadortrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\coordinadordetrafico\\panelcoordinadortrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\capadepresentacion\\forms\\coordinadordetrafico\\panelcoordinadortrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\coordinadordetrafico\\panelcoordinadortrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\medida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\medida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\capadepresentacion\\forms\\jefetrafico\\paneljefetrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\jefetrafico\\paneljefetrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\capadepresentacion\\forms\\inicio\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\inicio\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\moneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\moneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\condicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\condicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\forms\\inicio\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\inicio\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\forms\\jefetrafico\\paneljefetrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\jefetrafico\\paneljefetrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\forms\\inicio\\inicio.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\forms\\inicio\\inicio.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capaentidad\\transporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97845114-E827-44EA-8852-2B82CB89EADB}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\transporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|e:\\moanso\\final\\el amuna s.a.c\\el amuna s.a.c\\capadepresentacion\\capadepresentacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{79FEEF65-F2B2-4B81-87E1-0ADB06FD58E0}|CapadePresentacion\\CapadePresentacion.csproj|solutionrelative:capadepresentacion\\capadepresentacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrudUnidad.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAgwP0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:13:54.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudUnidad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CruddeUnidades\\CrudUnidad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:15:33.195Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Guiatransporte.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Guiatransporte.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Guiatransporte.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Guiatransporte.cs",
+              "RelativeToolTip": "CapaEntidad\\Guiatransporte.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:20:25.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Cliente.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Cliente.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Cliente.cs",
+              "RelativeToolTip": "CapaEntidad\\Cliente.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:53:18.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dat_Conductor.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaDatos\\Dat_Conductor.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Dat_Conductor.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaDatos\\Dat_Conductor.cs",
+              "RelativeToolTip": "CapaDatos\\Dat_Conductor.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:31:34.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dat_Medida.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaDatos\\Dat_Medida.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Dat_Medida.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaDatos\\Dat_Medida.cs",
+              "RelativeToolTip": "CapaDatos\\Dat_Medida.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAwwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:54:53.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Log_Medida.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaLogica\\Log_Medida.cs",
+              "RelativeDocumentMoniker": "CapaLogica\\Log_Medida.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaLogica\\Log_Medida.cs",
+              "RelativeToolTip": "CapaLogica\\Log_Medida.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:47:57.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdenTransporte.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\OrdenTransporte.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\OrdenTransporte.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\OrdenTransporte.cs",
+              "RelativeToolTip": "CapaEntidad\\OrdenTransporte.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:20:11.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Crudclientes.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs",
+              "ViewState": "AgIAADcBAAAAAAAAAAAwwE8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:07.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Crudclientes.cs [Design]",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs",
+              "ToolTip": "C:\\Users\\MAMAYOVA\\source\\repos\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\CrudCliente\\Crudclientes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:00:43.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Log_Cliente.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaLogica\\Log_Cliente.cs",
+              "RelativeDocumentMoniker": "CapaLogica\\Log_Cliente.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaLogica\\Log_Cliente.cs",
+              "RelativeToolTip": "CapaLogica\\Log_Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:19:50.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Conductor.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Conductor.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Conductor.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Conductor.cs",
+              "RelativeToolTip": "CapaEntidad\\Conductor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:08.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Ubigeo.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Ubigeo.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Ubigeo.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Ubigeo.cs",
+              "RelativeToolTip": "CapaEntidad\\Ubigeo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:47.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Log_Conductor.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaLogica\\Log_Conductor.cs",
+              "RelativeDocumentMoniker": "CapaLogica\\Log_Conductor.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaLogica\\Log_Conductor.cs",
+              "RelativeToolTip": "CapaLogica\\Log_Conductor.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAcwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:56:32.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PanelCoordinadorTrafico.cs [Design]",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs",
+              "ToolTip": "C:\\Users\\MAMAYOVA\\source\\repos\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:01:11.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "conexion.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaDatos\\conexion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\conexion.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaDatos\\conexion.cs",
+              "RelativeToolTip": "CapaDatos\\conexion.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:28:44.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PanelCoordinadorTrafico.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\Coordinadordetrafico\\PanelCoordinadorTrafico.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAA5wD4AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:04:00.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Medida.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Medida.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Medida.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Medida.cs",
+              "RelativeToolTip": "CapaEntidad\\Medida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:26.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Inicio.cs [Design]",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\inicio\\Inicio.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\inicio\\Inicio.cs",
+              "ToolTip": "C:\\Users\\MAMAYOVA\\source\\repos\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\inicio\\Inicio.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:05:09.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PanelJefeTrafico.cs [Design]",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs",
+              "ToolTip": "C:\\Users\\MAMAYOVA\\source\\repos\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:23:36.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Marca.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Marca.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Marca.cs",
+              "RelativeToolTip": "CapaEntidad\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:23.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Moneda.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Moneda.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Moneda.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Moneda.cs",
+              "RelativeToolTip": "CapaEntidad\\Moneda.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:18:33.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Ruta.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Ruta.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Ruta.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Ruta.cs",
+              "RelativeToolTip": "CapaEntidad\\Ruta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:43.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Producto.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Producto.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Producto.cs",
+              "RelativeToolTip": "CapaEntidad\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:39.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Vehiculo.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Vehiculo.cs",
+              "RelativeToolTip": "CapaEntidad\\Vehiculo.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA/wBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:31:41.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Clase.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Clase.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Clase.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Clase.cs",
+              "RelativeToolTip": "CapaEntidad\\Clase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:54:43.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Condicion.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Condicion.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Condicion.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Condicion.cs",
+              "RelativeToolTip": "CapaEntidad\\Condicion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:03.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Color.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Color.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Color.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Color.cs",
+              "RelativeToolTip": "CapaEntidad\\Color.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:54:52.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Categoria.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Categoria.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\Categoria.cs",
+              "RelativeToolTip": "CapaEntidad\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:54:48.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Inicio.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\inicio\\Inicio.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\inicio\\Inicio.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\inicio\\Inicio.cs",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\inicio\\Inicio.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:05:11.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Inicio.Designer.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\inicio\\Inicio.Designer.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\inicio\\Inicio.Designer.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\inicio\\Inicio.Designer.cs",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\inicio\\Inicio.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:52:25.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PanelJefeTrafico.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs",
+              "RelativeDocumentMoniker": "CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs",
+              "RelativeToolTip": "CapadePresentacion\\Forms\\JefeTrafico\\PanelJefeTrafico.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:04:15.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "transporte.cs",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\transporte.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\transporte.cs",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapaEntidad\\transporte.cs",
+              "RelativeToolTip": "CapaEntidad\\transporte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:55:30.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CapadePresentacion.csproj",
+              "DocumentMoniker": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\CapadePresentacion.csproj",
+              "RelativeDocumentMoniker": "CapadePresentacion\\CapadePresentacion.csproj",
+              "ToolTip": "E:\\Moanso\\final\\EL AMUNA S.A.C\\EL AMUNA S.A.C\\CapadePresentacion\\CapadePresentacion.csproj",
+              "RelativeToolTip": "CapadePresentacion\\CapadePresentacion.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T16:50:27.625Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

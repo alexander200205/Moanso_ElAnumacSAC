@@ -1,0 +1,24 @@
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\bin\Debug\net8.0\CapaEntidad.deps.json
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\bin\Debug\net8.0\CapaEntidad.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\bin\Debug\net8.0\CapaEntidad.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.AssemblyInfoInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.AssemblyInfo.cs
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\refint\CapaEntidad.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\ref\CapaEntidad.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\bin\Debug\net8.0\CapaEntidad.deps.json
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\bin\Debug\net8.0\CapaEntidad.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\bin\Debug\net8.0\CapaEntidad.pdb
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.csproj.AssemblyReference.cache
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.GeneratedMSBuildEditorConfig.editorconfig
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.AssemblyInfoInputs.cache
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.AssemblyInfo.cs
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.csproj.CoreCompileInputs.cache
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\refint\CapaEntidad.dll
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\CapaEntidad.pdb
+E:\Moanso\final\EL AMUNA S.A.C\EL AMUNA S.A.C\CapaEntidad\obj\Debug\net8.0\ref\CapaEntidad.dll
